@@ -311,3 +311,27 @@ Next step is to create an email template.
 Click on Email Templates -> New Template. 
 
 ![image](https://github.com/Redfox-Secuirty/A-Complete-Guide-to-Phishing-Simulation-with-gophish/assets/173128884/f28c024e-7f8e-4e89-9854-f7a8c5b12099)
+
+Give the template a suitable name and create a custom page as shown below.
+
+![image](https://github.com/Redfox-Secuirty/A-Complete-Guide-to-Phishing-Simulation-with-gophish/assets/173128884/d60abadf-83a9-4402-a03d-6789287e6158)
+
+Click on “Save Template”. 
+
+![image](https://github.com/Redfox-Secuirty/A-Complete-Guide-to-Phishing-Simulation-with-gophish/assets/173128884/b37455b6-ee80-4700-8c98-8dd082af84c0)
+
+Navigate to Campaigns -> New Campaign. 
+
+![image](https://github.com/Redfox-Secuirty/A-Complete-Guide-to-Phishing-Simulation-with-gophish/assets/173128884/654fd81f-c85c-408e-9c79-cfab8eae02fa)
+
+![image](https://github.com/Redfox-Secuirty/A-Complete-Guide-to-Phishing-Simulation-with-gophish/assets/173128884/f09f2b68-8c00-42e1-9e06-7c136c802ab2)
+
+![image](https://github.com/Redfox-Secuirty/A-Complete-Guide-to-Phishing-Simulation-with-gophish/assets/173128884/edb6bbde-3a7d-47ca-9c4d-1501901c0c55)
+
+Once the target users submit their credentials, the evilginx2 sessions can be watched and used to replay the cookie sessions through the browser. It may take a few minutes for the victim to notice the malicious email in their inbox. When the phishing campaign begins, you should be transferred to a page that displays the campaign’s outcomes. You have completed all of your tasks, and all you can do now is wait and hope that one of your emails gets opened by a victim. If the email was sent successfully, the victim should be able to receive it. Remember that spam filters and other email defences may attempt to block your emails or tell a system administrator that your email appears suspect. If this happens, experiment with less suspicious email templates, payloads, landing pages, and sending profiles. 
+
+Before delivering their best payloads, most penetration testers will try to investigate their target’s phishing mitigations by sending simple payloads to see if they are blocked. For example, they may send a few test emails to see if macro-enabled Word or Excel files, malicious links, or custom binaries are banned. Whether particular payloads are being prohibited by your target’s email server, you can see if there is any way to get around these defences. If you want to adopt this method, you should create numerous email templates for each sort of test. 
+
+[Redfox Security](https://redfoxsec.com/) is a diverse network of expert security consultants with a global mindset and a collaborative culture. With a combination of data-driven, research-based, and manual testing methodologies, we proudly deliver robust security solutions.
+
+“Join us on our journey of growth and development by signing up for our comprehensive [courses](https://training.redfoxsec.com/), if you want to excel in the field of cybersecurity.”
